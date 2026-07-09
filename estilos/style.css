@@ -30,13 +30,21 @@ main {
 section#login{
         background-color: white;
         width: 250px;
-        height: 400px;
+        height: 430px;
         border-radius: 25px;
         overflow: hidden;
         box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.450);
 
         transition: width 0.5s height 0.5s;
         transition-timing-function: ease;
+}
+h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+p{
+    font-size: 0.8;
+    padding: 5px;
 }
 div#imagem{
     background: var(--cor1) url(../imagens/imagemlog.png) no-repeat;
@@ -48,20 +56,38 @@ div#formulario{
     display: block;
     padding: 10px;
 }
-h1{
-    text-align: center;
-    margin-bottom: 10px;
+div.campo{
+    height: 20px;
+    border-radius: 7px;
+    margin: 5px 0px;
 }
-p{
-    font-size: 0.8;
-    padding: 5px;
+input[type=submit]{
+    width: 100%;
+    background-color: var(--cor0);
+    border: none;
+    border-radius: 7px;
+    color: white;
+    height: 20px;
+    cursor: pointer;
+}
+input[type=submit]:hover{
+    background-color:skyblue;
+}
+input{
+    width: 100%;
+    border-radius: 7px;
+}
+a{
+    text-decoration: none;
+    display: block;
+}
+a:hover{
+    text-decoration: underline;
 }
 @media screen and (min-width: 768px) and (max-width: 992px){
-    body{
-        background-image: linear-gradient(to bottom, skyblue, #002a5e);
-    }
     section#login{
         width: 90vw;
+        height: 335px;
     }
 
     div#imagem{
@@ -73,14 +99,32 @@ p{
         float: left;
         width: 50%;
     }
+    div.campo{
+    height: 20px;
+    border-radius: 7px;
+    margin: 7px 0px;
+    padding: 5px;
+}
+
+a{
+    padding: 5px;
+    margin: 5px;
+}
+p{
+    font-size: 1.2em;
+}
+input{
+    height: 25px;
+}
+input[type=submit]{
+    height: 25px;
+}
 }
 
 @media screen and (min-width: 993px) {
-    body{
-        background-image: linear-gradient(to bottom, skyblue, #002a5e);
-    }
     section#login{
         width: 950px;
+        
     }
 
     div#imagem{
@@ -92,4 +136,25 @@ p{
         float: left;
         width: 50%;
     }
+div.campo{
+    height: 40px;
+    border-radius: 7px;
+    margin: 10px 0px;
+    padding: 5px;
+}
+a{
+    padding: 10px;
+    margin: 10px;
+}
+p{
+    font-size: 1.3em;
+}
+input{
+    height: 40px;
+    margin: 5px;
+}
+input[type=submit]{
+    height: 40px;
+    margin: 5px;
+}
 }
