@@ -16,7 +16,18 @@
                 <h1>login</h1>
                 <p>Faça login para acessar sua conta</p>
                 <form action="login.php" method="post">
-
+                    <div class="campo">
+                    
+                        <label for="ilogin"></label>
+                        <input type="email" name="login" id="ilogin" placeholder="E-mail" autocomplete="email" required>
+                    </div>
+                    <div class="campo">
+                        <label for="isenha"></label>
+                        <input type="password" name="senha" id="isenha" placeholder="Senha" autocomplete="off" required>
+                    </div>
+                
+                    <a href="esqueci.html">Esqueci a senha</a>
+                    <div class="campo"><input type="submit" value="Entrar"></div>
                 </form>
             </div>
         </section>
