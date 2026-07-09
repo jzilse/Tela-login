@@ -34,6 +34,9 @@ section#login{
         border-radius: 25px;
         overflow: hidden;
         box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.450);
+
+        transition: width 0.5s height 0.5s;
+        transition-timing-function: ease;
 }
 div#imagem{
     background: var(--cor1) url(../imagens/imagemlog.png) no-repeat;
@@ -44,4 +47,42 @@ div#imagem{
 div#formulario{
     display: block;
     padding: 10px;
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px){
+    body{
+        background-image: linear-gradient(to bottom, skyblue, #002a5e);
+    }
+    section#login{
+        width: 90vw;
+    }
+
+    div#imagem{
+        float: left;
+        width: 50%;
+        height: 100%;
+    }
+    div#formulario {
+        float: right;
+        width: 50%;
+    }
+}
+
+@media screen and (min-width: 993px) {
+    body{
+        background-image: linear-gradient(to bottom, skyblue, #002a5e);
+    }
+    section#login{
+        width: 950px;
+    }
+
+    div#imagem{
+        float: left;
+        width: 50%;
+        height: 100%;
+    }
+    div#formulario {
+        float: right;
+        width: 50%;
+    }
 }
